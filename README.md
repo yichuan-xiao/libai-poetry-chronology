@@ -1,3 +1,5 @@
+固定网址：https://yichuan-xiao.github.io/libai-poetry-chronology/
+
 # 李白诗歌编年总览（公元701—762）
 
 ## 文件
